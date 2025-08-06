@@ -4,7 +4,7 @@ Protótipo de um jogo em HTML5 com JavaScript, onde o objetivo é subir platafor
 
 ## Estrutura
 - `index.html` — HTML do jogo
-- `style.css` — Estilo visual do jogo (não fornecido neste exemplo)
+- `style.css` — Estilo visual do jogo 
 - `game.js` — Lógica principal do jogo
 
 > Este é apenas um protótipo.
