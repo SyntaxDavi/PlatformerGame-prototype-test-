@@ -1,0 +1,19 @@
+# Ignorar arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar pastas de build (caso adicione futuramente)
+dist/
+build/
+
+# Ignorar arquivos temporários de editores
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Node.js (se for usar futuramente)
+node_modules/
+
+# VSCode settings
+.vscode/
